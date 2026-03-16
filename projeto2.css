@@ -1,0 +1,111 @@
+/*configuração geral - inicio*/
+*{
+    box-sizing: border-box;   
+   padding: 0;
+   margin: 0;
+   font-family: "roboto" ,sans-serif;
+}
+
+body{
+    background-color: #7d7d7d;
+}
+
+.interface{
+    max-width: 1280px;
+    margin: 0 auto;
+}
+/*configuração geral - final*/
+
+
+/*header inicio*/
+header{
+    padding: 20px 4%;
+}
+header>.interface{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+header h1{
+    color: #ffffff;
+    font-size: 50px;
+}
+header a{
+    color: #ffffff;
+    text-decoration: none;
+    display: inline-block;
+}
+header .btn-volta button{
+    color: #000000;
+    padding: 10px 40px;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 30px;
+    border: 0;
+    background-color: rgb(255, 255, 255);
+}
+header a:hover{
+    color:  #aa976e;
+    transform: scale(1.05);
+     transition: .2;
+}
+/*header final*/
+
+.container{
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 20px 4%;
+    align-items: center;
+    text-align: center;
+}
+
+
+.sobre p{
+    font-size: 20px;
+    margin-bottom: 4%;
+    color: #000000;
+}
+.sobre h2{
+    color: #ff0000;
+}
+
+.foto img{
+    margin: 4%;
+    width: 500px;
+    margin-bottom: 10px;
+}
+
+
+.container h1{
+  color: #ffffff;
+  margin: 5%;
+}
+
+
+.inicio h1{
+
+}
+.txt-explicativo p{
+    font-size: 20px;
+    margin-bottom: 4%;
+}
+
+.final p {
+    font-size: 20px;
+    margin-bottom: 4%;
+    color: #000000;
+}
+
+
+
+/*footer inicio*/
+footer{
+    background-color:#505050;
+    text-align: center;
+    padding: 20px 0;
+    color: #ffffff;
+    position: relative;
+ 
+}
+/*footer final*/
